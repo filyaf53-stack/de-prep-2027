@@ -1,0 +1,23 @@
+[33mcommit b7ed7fe6989daeec18c31d12bf86a5b3fb8054aa[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m
+Author: Илья <peakbb@mail.ru>
+Date:   Tue Dec 1 15:34:45 2026 +0300
+
+    docs: добавлен отчет за день 1
+
+[33mcommit a47cb4588621984c4fd8ac09ee508c38ce30bfb1[m
+Author: Илья <peakbb@mail.ru>
+Date:   Tue Dec 1 15:26:33 2026 +0300
+
+    docs: добавлен README.md
+
+[33mcommit ad9ec33b06abd7d76dfd6c8586e5584d83522f5d[m
+Author: Илья <peakbb@mail.ru>
+Date:   Tue Dec 1 14:56:30 2026 +0300
+
+    docs: добавлена декомпозиция ТЗ
+
+[33mcommit 0e36bb04f97f568df726bb7a54f6fb4b8b4ea6ba[m
+Author: Илья <peakbb@mail.ru>
+Date:   Tue Dec 1 14:47:16 2026 +0300
+
+    chore: структура проекта и requirments

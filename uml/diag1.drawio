@@ -1,0 +1,77 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="436e8e_MkcBW6l4dwVZT">
+    <mxGraphModel dx="2285" dy="1179" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="P4aA_esPbXIoFwePw8iS-1" parent="1" style="text;whiteSpace=wrap;html=1;" value="&#xa;  &#xa;    &#xa;      &#xa;        &#xa;        &#xa;&#xa;        &#xa;        &#xa;          &#xa;        &#xa;        &#xa;          &#xa;        &#xa;        &#xa;          &#xa;        &#xa;        &#xa;          &#xa;        &#xa;&#xa;        &#xa;        &#xa;          &#xa;        &#xa;        &#xa;          &#xa;        &#xa;        &#xa;          &#xa;        &#xa;        &#xa;          &#xa;        &#xa;&#xa;        &#xa;        &#xa;          &#xa;        &#xa;        &#xa;          &#xa;        &#xa;        &#xa;          &#xa;        &#xa;        &#xa;          &#xa;        &#xa;&#xa;        &#xa;        &#xa;          &#xa;        &#xa;        &#xa;          &#xa;        &#xa;        &#xa;          &#xa;        &#xa;        &#xa;          &#xa;        &#xa;&#xa;        &#xa;        &#xa;          &#xa;        &#xa;        &#xa;          &#xa;        &#xa;        &#xa;          &#xa;        &#xa;        &#xa;          &#xa;        &#xa;&#xa;        &#xa;        &#xa;          &#xa;        &#xa;        &#xa;          &#xa;        &#xa;        &#xa;          &#xa;        &#xa;        &#xa;          &#xa;        &#xa;&#xa;        &#xa;        &#xa;          &#xa;        " vertex="1">
+          <mxGeometry height="1380" width="30" x="650" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="JPe-7AdfOwfotftOA763-1" parent="1" style="text;whiteSpace=wrap;html=1;" value="&#xa;  &#xa;    &#xa;      &#xa;        &#xa;        &#xa;&#xa;        &#xa;        &#xa;          &#xa;        &#xa;        &#xa;          &#xa;        &#xa;        &#xa;          &#xa;        &#xa;        &#xa;          &#xa;        &#xa;&#xa;        &#xa;        &#xa;          &#xa;        &#xa;        &#xa;          &#xa;        &#xa;        &#xa;          &#xa;        &#xa;        &#xa;          &#xa;        &#xa;&#xa;        &#xa;        &#xa;          &#xa;        &#xa;        &#xa;          &#xa;        &#xa;        &#xa;          &#xa;        &#xa;        &#xa;          &#xa;        &#xa;&#xa;        &#xa;        &#xa;          &#xa;        &#xa;        &#xa;          &#xa;        &#xa;        &#xa;          &#xa;        &#xa;        &#xa;          &#xa;        &#xa;&#xa;        &#xa;        &#xa;          &#xa;        &#xa;        &#xa;          &#xa;        &#xa;        &#xa;          &#xa;        &#xa;        &#xa;          &#xa;        &#xa;&#xa;        &#xa;        &#xa;          &#xa;        &#xa;        &#xa;          &#xa;        &#xa;        &#xa;          &#xa;        &#xa;        &#xa;          &#xa;        &#xa;&#xa;        &#xa;        &#xa;          &#xa;        " vertex="1">
+          <mxGeometry height="1380" width="30" x="80" as="geometry" />
+        </mxCell>
+        <mxCell id="JPe-7AdfOwfotftOA763-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;fillColor=#ffffff;strokeColor=#000000;" value="&lt;b&gt;Клиент (Слушатель)&lt;/b&gt;&lt;hr&gt;&lt;p align=&quot;left&quot; style=&quot;margin:0 4px;&quot;&gt;- id: int&lt;br&gt;- ФИО: string&lt;br&gt;- телефон: string&lt;br&gt;- email: string&lt;/p&gt;&lt;hr&gt;&lt;p align=&quot;left&quot; style=&quot;margin:0 4px;&quot;&gt;+ выбратьКурс(): void&lt;br&gt;+ записатьсяНаКурс(): void&lt;br&gt;+ оплатитьКурс(): void&lt;br&gt;+ получитьСертификат(): void&lt;/p&gt;" vertex="1">
+          <mxGeometry height="190" width="210" x="60" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JPe-7AdfOwfotftOA763-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;fillColor=#ffffff;strokeColor=#000000;" value="&lt;b&gt;Заявка&lt;/b&gt;&lt;hr&gt;&lt;p align=&quot;left&quot; style=&quot;margin:0 4px;&quot;&gt;- id: int&lt;br&gt;- статус: string&lt;br&gt;- датаСоздания: date&lt;/p&gt;&lt;hr&gt;&lt;p align=&quot;left&quot; style=&quot;margin:0 4px;&quot;&gt;+ создатьЗаявку(): void&lt;/p&gt;" vertex="1">
+          <mxGeometry height="130" width="190" x="430" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JPe-7AdfOwfotftOA763-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;fillColor=#ffffff;strokeColor=#000000;" value="&lt;b&gt;Курс&lt;/b&gt;&lt;hr&gt;&lt;p align=&quot;left&quot; style=&quot;margin:0 4px;&quot;&gt;- id: int&lt;br&gt;- название: string&lt;br&gt;- стоимость: decimal&lt;/p&gt;&lt;hr&gt;" vertex="1">
+          <mxGeometry height="120" width="190" x="780" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JPe-7AdfOwfotftOA763-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;fillColor=#ffffff;strokeColor=#000000;" value="&lt;b&gt;Платёжный документ&lt;/b&gt;&lt;hr&gt;&lt;p align=&quot;left&quot; style=&quot;margin:0 4px;&quot;&gt;- id: int&lt;br&gt;- сумма: decimal&lt;br&gt;- датаОплаты: date&lt;/p&gt;&lt;hr&gt;&lt;p align=&quot;left&quot; style=&quot;margin:0 4px;&quot;&gt;+ подтвердитьОплату(): void&lt;/p&gt;" vertex="1">
+          <mxGeometry height="130" width="210" x="60" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="JPe-7AdfOwfotftOA763-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;fillColor=#ffffff;strokeColor=#000000;" value="&lt;b&gt;Менеджер&lt;/b&gt;&lt;hr&gt;&lt;p align=&quot;left&quot; style=&quot;margin:0 4px;&quot;&gt;- id: int&lt;br&gt;- ФИО: string&lt;/p&gt;&lt;hr&gt;&lt;p align=&quot;left&quot; style=&quot;margin:0 4px;&quot;&gt;+ уточнитьДетали(): void&lt;br&gt;+ записатьНаКурс(): void&lt;br&gt;+ вестиУчёт(): void&lt;br&gt;+ сделатьРассылку(): void&lt;/p&gt;" vertex="1">
+          <mxGeometry height="160" width="210" x="430" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="JPe-7AdfOwfotftOA763-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;fillColor=#ffffff;strokeColor=#000000;" value="&lt;b&gt;Группа&lt;/b&gt;&lt;hr&gt;&lt;p align=&quot;left&quot; style=&quot;margin:0 4px;&quot;&gt;- id: int&lt;br&gt;- номерГруппы: string&lt;br&gt;- расписание: string&lt;/p&gt;&lt;hr&gt;&lt;p align=&quot;left&quot; style=&quot;margin:0 4px;&quot;&gt;+ добавитьСлушателя(): void&lt;/p&gt;" vertex="1">
+          <mxGeometry height="130" width="200" x="780" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="JPe-7AdfOwfotftOA763-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;fillColor=#ffffff;strokeColor=#000000;" value="&lt;b&gt;Сертификат&lt;/b&gt;&lt;hr&gt;&lt;p align=&quot;left&quot; style=&quot;margin:0 4px;&quot;&gt;- id: int&lt;br&gt;- номерСертификата: string&lt;br&gt;- датаВыдачи: date&lt;/p&gt;&lt;hr&gt;&lt;p align=&quot;left&quot; style=&quot;margin:0 4px;&quot;&gt;+ выдать(): void&lt;/p&gt;" vertex="1">
+          <mxGeometry height="130" width="210" x="430" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="JPe-7AdfOwfotftOA763-9" edge="1" parent="1" source="JPe-7AdfOwfotftOA763-2" style="endArrow=none;html=1;rounded=0;labelBackgroundColor=#ffffff;" target="JPe-7AdfOwfotftOA763-3" value="1   подаёт   0..*">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JPe-7AdfOwfotftOA763-10" edge="1" parent="1" source="JPe-7AdfOwfotftOA763-3" style="endArrow=none;html=1;rounded=0;labelBackgroundColor=#ffffff;" target="JPe-7AdfOwfotftOA763-4" value="0..*   на   1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JPe-7AdfOwfotftOA763-11" edge="1" parent="1" source="JPe-7AdfOwfotftOA763-2" style="endArrow=none;html=1;rounded=0;labelBackgroundColor=#ffffff;" target="JPe-7AdfOwfotftOA763-5" value="1   предоставляет   0..*">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JPe-7AdfOwfotftOA763-12" edge="1" parent="1" source="JPe-7AdfOwfotftOA763-5" style="endArrow=none;html=1;rounded=0;labelBackgroundColor=#ffffff;" target="JPe-7AdfOwfotftOA763-6" value="0..*   проверяет   1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JPe-7AdfOwfotftOA763-13" edge="1" parent="1" source="JPe-7AdfOwfotftOA763-6" style="endArrow=none;html=1;rounded=0;labelBackgroundColor=#ffffff;" target="JPe-7AdfOwfotftOA763-7" value="1   ведёт учёт   0..*">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JPe-7AdfOwfotftOA763-14" edge="1" parent="1" source="JPe-7AdfOwfotftOA763-4" style="endArrow=none;html=1;rounded=0;labelBackgroundColor=#ffffff;" target="JPe-7AdfOwfotftOA763-7" value="1   обучается в   0..*">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JPe-7AdfOwfotftOA763-15" edge="1" parent="1" source="JPe-7AdfOwfotftOA763-2" style="endArrow=none;html=1;rounded=0;labelBackgroundColor=#ffffff;exitX=0.25;exitY=1;entryX=0;entryY=0.5;" target="JPe-7AdfOwfotftOA763-8" value="1   получает   0..*">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="113" y="615" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="JPe-7AdfOwfotftOA763-16" edge="1" parent="1" source="JPe-7AdfOwfotftOA763-4" style="endArrow=none;html=1;rounded=0;labelBackgroundColor=#ffffff;exitX=0.75;exitY=1;entryX=1;entryY=0.5;" target="JPe-7AdfOwfotftOA763-8" value="1   выдаётся по   0..*">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1020" y="180" />
+              <mxPoint x="1020" y="615" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="JPe-7AdfOwfotftOA763-17" edge="1" parent="1" source="JPe-7AdfOwfotftOA763-2" style="endArrow=diamondThin;endFill=0;endSize=14;html=1;rounded=0;labelBackgroundColor=#ffffff;exitX=1;exitY=0.75;entryX=0.5;entryY=0;" target="JPe-7AdfOwfotftOA763-7" value="0..*   входит в   1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="880" y="203" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

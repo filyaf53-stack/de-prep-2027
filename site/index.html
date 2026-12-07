@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Языковой портал — школа иностранных языков</title>
+  <!-- Подключаем Bootstrap 5 для соответствия требованиям КИМ -->
+  <link href="https://jsdelivr.net" rel="stylesheet">
+  <!-- Подключаем наши стили (идут ниже Bootstrap, чтобы перекрывать его правила) -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Шапка сайта -->
+  <header class="header">
+    <div class="container header__row">
+      <a class="logo" href="index.html">Языковой портал</a>
+      <nav class="nav" aria-label="Главное меню">
+        <a class="nav__link" href="index.html">Главная</a>
+        <a class="nav__link" href="courses.html">Курсы</a>
+        <a href="signup.html" class="btn btn--small">Записаться</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Главный экран (Hero) -->
+    <section class="hero">
+      <div class="container">
+        <h1>Говорите с миром на его языке</h1>
+        <p class="hero__subtitle">Онлайн-школа иностранных языков с носителями и персональной программой обучения</p>
+        <a href="signup.html" class="btn btn--cta">Записаться на бесплатный урок</a>
+      </div>
+    </section>
+
+    <!-- Секция преимуществ (Сетка на CSS Grid) -->
+    <section class="advantages" aria-labelledby="advantages-title">
+      <div class="container">
+        <h2 id="advantages-title" class="section-title">Наши преимущества</h2>
+        <div class="advantages__grid">
+          
+          <article class="advantage-card">
+            <div class="advantage-card__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+            </div>
+            <h3 class="advantage-card__title">Гибкий график</h3>
+            <p class="advantage-card__text">Занимайтесь в удобное время утром, днём или вечером с любого устройства.</p>
+          </article>
+
+          <article class="advantage-card">
+            <div class="advantage-card__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+            <h3 class="advantage-card__title">Опытные преподаватели</h3>
+            <p class="advantage-card__text">Сертифицированные педагоги и носители языка с опытом работы от 5 лет.</p>
+          </article>
+
+          <article class="advantage-card">
+            <div class="advantage-card__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+              </svg>
+            </div>
+            <h3 class="advantage-card__title">Прозрачная оплата</h3>
+            <p class="advantage-card__text">Никаких скрытых платежей. Фиксированная стоимость пакета уроков и скидки за интенсив.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Разметка слайдера отзывов (с использованием утилит Bootstrap: d-flex, align-items-center, gap-3) -->
+    <section class="reviews" aria-labelledby="reviews-title">
+      <div class="container">
+        <h2 id="reviews-title" class="section-title">Отзывы студентов</h2>
+        
+        <div class="slider">
+          <button type="button" class="slider__arrow slider__arrow--prev" aria-label="Предыдущий отзыв">&lt;</button>
+          
+          <div class="slider__viewport">
+            <div class="slider__track">
+              
+              <!-- Карточка 1 (Активная) -->
+              <article class="review-card">
+                <div class="review-card__header d-flex align-items-center justify-content-between gap-3">
+                  <div class="d-flex align-items-center gap-3">
+                    <div class="review-card__avatar" aria-hidden="true">ДС</div>
+                    <div>
+                      <h3 class="review-card__name mb-0">Дмитрий С.</h3>
+                      <span class="review-card__course">Немецкий · Старт</span>
+                    </div>
+                  </div>
+                  <div class="review-card__stars" aria-label="Оценка 5 из 5">★★★★★</div>
+                </div>
+                <p class="review-card__quote mt-3 mb-0">«Гибкий график — занимался вечерами после работы. Ни одного скрытого платежа за полгода, скидку за интенсив дали сразу.»</p>
+              </article>
+
+              <!-- Карточка 2 (Для будущей логики слайдера) -->
+              <article class="review-card" hidden>
+                <div class="review-card__header d-flex align-items-center justify-content-between gap-3">
+                  <div class="d-flex align-items-center gap-3">
+                    <div class="review-card__avatar" aria-hidden="true">АК</div>
+                    <div>
+                      <h3 class="review-card__name mb-0">Анна К.</h3>
+                      <span class="review-card__course">Английский · Разговорный</span>
+                    </div>
+                  </div>
+                  <div class="review-card__stars" role="img" aria-label="Оценка 5 из 5">★★★★★</div>
+                </div>
+                <p class="review-card__quote mt-3 mb-0">«Перестала бояться говорить уже через месяц занятий. Очень дружелюбная атмосфера и современные материалы.»</p>
+              </article>
+
+            </div>
+          </div>
+
+          <button type="button" class="slider__arrow slider__arrow--next" aria-label="Следующий отзыв">&gt;</button>
+        </div>
+
+        <!-- Точки пагинации -->
+        <div class="slider__dots d-flex justify-content-center gap-2 mt-4">
+          <button type="button" class="slider__dot is-active" aria-label="Слайд 1"></button>
+          <button type="button" class="slider__dot" aria-label="Слайд 2"></button>
+          <button type="button" class="slider__dot" aria-label="Слайд 3"></button>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Подвал с контактами -->
+  <footer class="footer">
+    <div class="container">
+      <address class="footer__contacts mb-0">
+        ул. Лесная, 12 · 
+        <a href="tel:+74951203040">+7 (495) 120-30-40</a> · 
+        <a href="mailto:hello@langportal.ru">hello@langportal.ru</a>
+      </address>
+    </div>
+  </footer>
+
+  <script src="js/slider.js"></script>
+</body>
+</html>

@@ -10,7 +10,7 @@
 * **База данных:** MySQL / MariaDB 10.4.21
 * **Веб-сервер:** Apache (в составе XAMPP 8.0.10)
 * **Среда разработки:** Visual Studio Code
-* **Инструменты проектирования:** Figma, draw.io
+* **Инструменты проектирования:** Figma, draw.io (Прототип Figma - https://www.figma.com/design/BwWR0VJPkFNJbiSRH8G7n8/Praktika?node-id=0-1&t=3RkXpdRCO35Bjozq-1)
 * **Система контроля версий:** Git 2.53.0
 
 ## 📂 Структура проекта

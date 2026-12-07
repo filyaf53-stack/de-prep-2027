@@ -1,0 +1,274 @@
+:root {
+  --primary: #5b6cff;
+  --accent: #ff4fa3;
+  --bg: #0e1220;
+  --surface: #171d31;
+  --text: #eef2ff;
+  --muted: #9aa8cf;
+  --border: rgba(255, 255, 255, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Manrope', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+}
+
+.container {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Шапка (Flexbox) */
+.header {
+  padding: 20px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.header__row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.logo:hover {
+  color: var(--primary);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.nav__link {
+  color: var(--muted);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.nav__link:hover {
+  color: var(--text);
+}
+
+/* Кнопки */
+.btn {
+  display: inline-block;
+  padding: 14px 28px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+  border: none;
+  transition: opacity 0.2s, transform 0.2s;
+}
+
+.btn:hover {
+  color: #fff;
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.btn--small {
+  padding: 8px 18px;
+  font-size: 14px;
+  border-radius: 8px;
+}
+
+/* Hero секция */
+.hero {
+  padding: 96px 0;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: clamp(28px, 5vw, 52px);
+  font-weight: 800;
+  line-height: 1.15;
+  margin-bottom: 20px;
+}
+
+.hero__subtitle {
+  color: var(--muted);
+  font-size: 18px;
+  max-width: 600px;
+  margin: 0 auto 32px;
+}
+
+/* Общие заголовки секций */
+.section-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+/* Преимущества (CSS Grid) */
+.advantages {
+  padding: 64px 0;
+}
+
+.advantages__grid {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.advantage-card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 28px;
+}
+
+.advantage-card__icon {
+  color: var(--primary);
+  margin-bottom: 16px;
+}
+
+.advantage-card__title {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.advantage-card__text {
+  color: var(--muted);
+  margin: 0;
+  font-size: 15px;
+}
+
+/* Слайдер отзывов */
+.reviews {
+  padding: 64px 0 96px;
+}
+
+.slider {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.slider__viewport {
+  flex: 1;
+}
+
+.review-card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 32px;
+}
+
+.review-card__avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--accent), var(--primary));
+  color: #fff;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.review-card__name {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.review-card__course {
+  font-size: 14px;
+  color: var(--primary);
+}
+
+.review-card__stars {
+  color: #38bdf8;
+  letter-spacing: 2px;
+  font-size: 18px;
+}
+
+.review-card__quote {
+  color: var(--muted);
+  font-style: italic;
+  font-size: 16px;
+}
+
+.slider__arrow {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text);
+  font-weight: 700;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background-color 0.2s;
+}
+
+.slider__arrow:hover {
+  background-color: var(--primary);
+}
+
+.slider__dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 99px;
+  background-color: var(--surface);
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  transition: width 0.2s, background-color 0.2s;
+}
+
+.slider__dot.is-active {
+  width: 28px;
+  background-color: #38bdf8;
+}
+
+/* Подвал */
+.footer {
+  padding: 32px 0;
+  border-top: 1px solid var(--border);
+  text-align: center;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.footer__contacts {
+  font-style: normal;
+}
+
+.footer__contacts a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+.footer__contacts a:hover {
+  text-decoration: underline;
+}
+
+.review-card__avatar--orange {
+  background: linear-gradient(135deg, #f59e0b, #fbbf24);
+  color: #1e293b;
+}

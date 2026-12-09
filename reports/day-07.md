@@ -26,7 +26,7 @@
 - `site/img/english.jpg`, `business.jpg`, `spanish.jpg`, `german.jpg`, `hero.jpg`
 - Скриншоты: `reports/img/day-07/` (index, courses, signup × 320/768/1280)
 - Репозиторий: https://github.com/filyaf53-stack/de-prep-2027
-- Коммит: будет указан после публикации (см. историю `master`)
+- Коммит: `4034410` — «День 7-8: страница курсов, адаптивность, калькулятор стоимости»
 
 ## 4. Самооценка
 9 / 10 (самооценка темы)

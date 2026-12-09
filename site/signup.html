@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Запись на бесплатный вводный урок в школе Lingua: познакомимся, определим уровень и подберём программу.">
+  <title>Запись на бесплатный урок — Lingua</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__row">
+      <a class="logo" href="index.html" aria-label="Lingua — на главную">lingua<span class="logo__dot">.</span></a>
+
+      <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="site-nav">
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+      </button>
+
+      <nav class="nav" id="site-nav" aria-label="Главное меню">
+        <a class="nav__link" href="index.html">Главная</a>
+        <a class="nav__link" href="courses.html">Курсы</a>
+        <a href="signup.html" class="btn btn--small" aria-current="page">Записаться</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="signup">
+    <div class="container signup__grid">
+      <div class="signup__intro">
+        <span class="eyebrow">Первый шаг</span>
+        <h1>Первый урок — бесплатно</h1>
+        <p>30 минут знакомства: определим уровень, обсудим цель и предложим подходящий формат. Без оплаты и обязательств.</p>
+
+        <ul class="signup__list">
+          <li>Подберём курс и преподавателя под вашу задачу</li>
+          <li>Покажем платформу и материалы</li>
+          <li>Ответим на вопросы о расписании и стоимости</li>
+        </ul>
+      </div>
+
+      <form class="signup-form" id="signup-form" novalidate>
+        <div class="form-field">
+          <label for="signup-name">Имя</label>
+          <input type="text" id="signup-name" name="name" autocomplete="name" placeholder="Как к вам обращаться" minlength="2" required>
+          <p class="form-error" id="name-error"></p>
+        </div>
+
+        <div class="form-field">
+          <label for="signup-phone">Телефон</label>
+          <input type="tel" id="signup-phone" name="phone" inputmode="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required>
+          <p class="form-error" id="phone-error"></p>
+        </div>
+
+        <div class="form-field">
+          <label for="signup-course">Курс</label>
+          <select id="signup-course" name="course">
+            <option value="any">Ещё не выбрал(а)</option>
+            <option value="english">Английский</option>
+            <option value="business">Бизнес-английский</option>
+            <option value="spanish">Испанский</option>
+            <option value="german">Немецкий</option>
+          </select>
+          <p class="form-error" id="course-error"></p>
+        </div>
+
+        <div class="form-field">
+          <label for="signup-time">Удобное время</label>
+          <select id="signup-time" name="time">
+            <option value="morning">Утро</option>
+            <option value="day" selected>День</option>
+            <option value="evening">Вечер</option>
+          </select>
+        </div>
+
+        <label class="form-consent">
+          <input type="checkbox" id="signup-consent" name="consent" required>
+          <span>Согласен(на) на обработку персональных данных для записи на урок</span>
+        </label>
+        <p class="form-error" id="consent-error"></p>
+
+        <button type="submit" class="btn btn--cta btn--block">Отправить заявку</button>
+
+        <p class="form-success" id="signup-success" role="status" hidden>Спасибо! Заявка принята — мы свяжемся с вами, чтобы подтвердить время урока.</p>
+        <p class="calc__note">Демо-режим: заявка проверяется на стороне браузера и не отправляется на сервер.</p>
+      </form>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a class="logo" href="index.html">lingua<span class="logo__dot">.</span></a>
+          <p>Языки, которые открывают мир. Для жизни, работы и новых маршрутов.</p>
+        </div>
+
+        <div>
+          <p class="footer__title">Связаться со школой</p>
+          <address class="footer__contacts">
+            <a href="tel:+74951203040">+7 (495) 120-30-40</a>
+            <a href="mailto:hello@lingua.example">hello@lingua.example</a>
+            Москва, ул. Лесная, 12
+          </address>
+        </div>
+
+        <div>
+          <p class="footer__title">Навигация</p>
+          <div class="footer__nav">
+            <a class="btn" href="index.html">Главная</a>
+            <a class="btn" href="courses.html">Курсы</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span>© 2026 Lingua · учебный проект</span>
+        <span>Все тексты, цены и отзывы — демонстрационные</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/signup.js"></script>
+</body>
+</html>

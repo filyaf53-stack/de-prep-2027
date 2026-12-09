@@ -144,7 +144,7 @@ h3 {
   align-items: stretch;
   gap: 6px;
   padding: 12px 20px 20px;
-  background: rgba(9, 17, 34, 0.98);
+  background: var(--bg-soft);
   border-bottom: 1px solid var(--border);
   box-shadow: var(--shadow);
 }

@@ -7,7 +7,10 @@ document.addEventListener('DOMContentLoaded', () => {
   const phoneInput = document.getElementById('signup-phone');
   const courseInput = document.getElementById('signup-course');
   const consentInput = document.getElementById('signup-consent');
+  const timeInput = document.getElementById('signup-time');
   const successBox = document.getElementById('signup-success');
+  const errorBox = document.getElementById('signup-error');
+  const submitButton = form.querySelector('button[type="submit"]');
 
   const errors = {
     name: document.getElementById('name-error'),
@@ -121,9 +124,10 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  form.addEventListener('submit', (event) => {
+  form.addEventListener('submit', async (event) => {
     event.preventDefault();
     successBox.hidden = true;
+    if (errorBox) errorBox.hidden = true;
 
     if (!validate()) {
       const firstInvalid = form.querySelector('[aria-invalid="true"]');
@@ -131,10 +135,54 @@ document.addEventListener('DOMContentLoaded', () => {
       return;
     }
 
-    successBox.hidden = false;
-    successBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-    form.reset();
-    courseInput.value = presetCourse && courseLabels[presetCourse] ? presetCourse : 'any';
-    [nameInput, phoneInput, courseInput, consentInput].forEach((input) => input.removeAttribute('aria-invalid'));
+    const payload = new URLSearchParams({
+      name: nameInput.value.trim(),
+      phone: phoneInput.value,
+      course: courseInput.value,
+      time: timeInput.value,
+      consent: consentInput.checked ? 'on' : '',
+    });
+
+    const buttonLabel = submitButton.textContent;
+    submitButton.disabled = true;
+    submitButton.textContent = 'Отправляем…';
+
+    try {
+      const response = await fetch('../server/save.php', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8',
+          Accept: 'application/json',
+        },
+        body: payload.toString(),
+      });
+      const data = await response.json().catch(() => ({}));
+
+      if (response.ok && data.ok) {
+        successBox.textContent = `Спасибо! Заявка №${data.id} принята — мы свяжемся с вами, чтобы подтвердить время урока.`;
+        successBox.hidden = false;
+        successBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        [nameInput, phoneInput, courseInput, consentInput].forEach((input) => input.removeAttribute('aria-invalid'));
+        return;
+      }
+
+      if (data.errors) {
+        Object.entries(data.errors).forEach(([field, message]) => setError(field, message));
+        form.querySelector('[aria-invalid="true"]')?.focus();
+      }
+
+      if (errorBox) {
+        errorBox.textContent = data.message || 'Не удалось отправить заявку. Попробуйте позже.';
+        errorBox.hidden = false;
+      }
+    } catch (error) {
+      if (errorBox) {
+        errorBox.textContent = 'Сервер недоступен. Запустите PHP-сервер и попробуйте снова.';
+        errorBox.hidden = false;
+      }
+    } finally {
+      submitButton.disabled = false;
+      submitButton.textContent = buttonLabel;
+    }
   });
 });

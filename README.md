@@ -18,6 +18,7 @@
 | `site/index.html` | Главная: hero-блок, преимущества, слайдер отзывов |
 | `site/courses.html` | Четыре направления обучения и калькулятор стоимости |
 | `site/signup.html` | Форма записи: маска телефона, клиентская валидация и отправка на сервер |
+| `site/schedule.html` | Расписание: дни недели, время, группы и фильтр по направлению |
 
 ## 🎨 Адаптивность и доступность
 * Mobile-first вёрстка и проверка на **320 / 768 / 1280 px**.
@@ -38,6 +39,11 @@
 
 * `signup-success-1280.png`, `signup-success-320-tiled.png` — успешная отправка формы
 * `db-applications-1280.png` — сохранённые заявки в таблице `applications`
+
+Скриншоты страницы расписания — в `reports/img/day-10/`:
+
+* `schedule-1280.png`, `schedule-768.png`, `schedule-320.png` — адаптивность
+* `schedule-filter-1280.png` — фильтр по направлению «Испанский»
 
 ## 🗄️ База данных
 Заявки сохраняются в MySQL/MariaDB, база `de_prep`, таблица `applications`.
@@ -72,7 +78,7 @@ npx serve site
 de-prep-2027/
 ├── uml/            # Диаграммы (задания 1–2)
 ├── proto/          # Прототипы, экспорты Figma
-├── site/           # Фронтенд: index.html, courses.html, signup.html
+├── site/           # Фронтенд: index.html, courses.html, signup.html, schedule.html
 │   ├── css/        # Стили
 │   ├── js/         # Скрипты
 │   └── img/        # Изображения
@@ -85,3 +91,4 @@ de-prep-2027/
 * `reports/day-07.md` — страница «Курсы», адаптивность и анимации.
 * `reports/day-08.md` — логика калькулятора стоимости и интерактивность.
 * `reports/day-09.md` — PHP и MySQL: сохранение заявки.
+* `reports/day-10.md` — страница расписания занятий и фильтр по направлению.

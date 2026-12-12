@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Преподаватели школы Lingua: английский, бизнес-английский, испанский и немецкий. Опыт, уровни и формат занятий — выберите педагога под свою цель.">
+  <title>Преподаватели — Lingua</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__row">
+      <a class="logo" href="index.html" aria-label="Lingua — на главную">lingua<span class="logo__dot">.</span></a>
+
+      <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="site-nav">
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+      </button>
+
+      <nav class="nav" id="site-nav" aria-label="Главное меню">
+        <a class="nav__link" href="index.html">Главная</a>
+        <a class="nav__link" href="courses.html">Курсы</a>
+        <a class="nav__link" href="schedule.html">Расписание</a>
+        <a class="nav__link" href="teachers.html" aria-current="page">Преподаватели</a>
+        <a class="nav__link" href="faq.html">FAQ</a>
+        <a href="signup.html" class="btn btn--small">Записаться</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Команда школы</span>
+        <h1>Преподаватели, с которыми легко заговорить</h1>
+        <p class="page-hero__subtitle">Восемь педагогов с опытом от 4 до 12 лет. Выберите язык и стаж — покажем, кто подходит под вашу цель и формат занятий.</p>
+      </div>
+    </section>
+
+    <section class="teachers" aria-labelledby="teachers-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">01 / команда</span>
+            <h2 id="teachers-title">Наши педагоги</h2>
+          </div>
+          <span class="section-heading__meta">8 преподавателей · средний опыт 8 лет</span>
+        </div>
+
+        <div class="teachers__toolbar">
+          <div class="teachers__filter-row" role="group" aria-label="Фильтр по языку">
+            <span class="teachers__filter-label">Язык</span>
+            <div class="teachers__chips">
+              <button type="button" class="teachers__filter is-active" data-lang="all" aria-pressed="true">Все</button>
+              <button type="button" class="teachers__filter" data-lang="english" aria-pressed="false">Английский</button>
+              <button type="button" class="teachers__filter" data-lang="business" aria-pressed="false">Бизнес-английский</button>
+              <button type="button" class="teachers__filter" data-lang="spanish" aria-pressed="false">Испанский</button>
+              <button type="button" class="teachers__filter" data-lang="german" aria-pressed="false">Немецкий</button>
+            </div>
+          </div>
+
+          <div class="teachers__filter-row" role="group" aria-label="Фильтр по опыту">
+            <span class="teachers__filter-label">Опыт</span>
+            <div class="teachers__chips">
+              <button type="button" class="teachers__filter is-active" data-years="all" aria-pressed="true">Любой</button>
+              <button type="button" class="teachers__filter" data-years="3" aria-pressed="false">3+ года</button>
+              <button type="button" class="teachers__filter" data-years="5" aria-pressed="false">5+ лет</button>
+              <button type="button" class="teachers__filter" data-years="8" aria-pressed="false">8+ лет</button>
+            </div>
+          </div>
+
+          <p class="teachers__count" id="teachers-count" aria-live="polite">Показаны все 8 преподавателей</p>
+        </div>
+
+        <div class="teachers__grid" id="teachers-grid">
+          <article class="teacher-card" data-lang="english" data-years="9">
+            <div class="teacher-card__top">
+              <span class="teacher-card__avatar" aria-hidden="true">АК</span>
+              <span class="teacher-card__rating" role="img" aria-label="Рейтинг 4,9 из 5">★ 4,9</span>
+            </div>
+            <span class="teacher-card__lang">Английский</span>
+            <h2 class="teacher-card__name">Анна Ковалёва</h2>
+            <p class="teacher-card__meta">9 лет опыта · A1–C1</p>
+            <p class="teacher-card__text">Разговорный английский и подготовка к экзаменам. Много практики и понятная система домашних заданий.</p>
+            <div class="teacher-card__footer">
+              <span class="teacher-card__format">Онлайн и офлайн</span>
+              <a class="teacher-card__link" href="signup.html">Записаться →</a>
+            </div>
+          </article>
+
+          <article class="teacher-card" data-lang="business" data-years="12">
+            <div class="teacher-card__top">
+              <span class="teacher-card__avatar" aria-hidden="true">ИЛ</span>
+              <span class="teacher-card__rating" role="img" aria-label="Рейтинг 5 из 5">★ 5,0</span>
+            </div>
+            <span class="teacher-card__lang">Бизнес-английский</span>
+            <h2 class="teacher-card__name">Игорь Лебедев</h2>
+            <p class="teacher-card__meta">12 лет опыта · B1–C1</p>
+            <p class="teacher-card__text">Переговоры, презентации и деловая переписка. Разбирает реальные рабочие кейсы учеников.</p>
+            <div class="teacher-card__footer">
+              <span class="teacher-card__format">Онлайн</span>
+              <a class="teacher-card__link" href="signup.html">Записаться →</a>
+            </div>
+          </article>
+
+          <article class="teacher-card" data-lang="spanish" data-years="7">
+            <div class="teacher-card__top">
+              <span class="teacher-card__avatar" aria-hidden="true">МО</span>
+              <span class="teacher-card__rating" role="img" aria-label="Рейтинг 4,9 из 5">★ 4,9</span>
+            </div>
+            <span class="teacher-card__lang">Испанский</span>
+            <h2 class="teacher-card__name">Мария Ортега</h2>
+            <p class="teacher-card__meta">7 лет опыта · A1–B2</p>
+            <p class="teacher-card__text">Носитель языка из Валенсии. Ставит живое произношение и ведёт разговорный клуб по пятницам.</p>
+            <div class="teacher-card__footer">
+              <span class="teacher-card__format">Онлайн и офлайн</span>
+              <a class="teacher-card__link" href="signup.html">Записаться →</a>
+            </div>
+          </article>
+
+          <article class="teacher-card" data-lang="german" data-years="8">
+            <div class="teacher-card__top">
+              <span class="teacher-card__avatar" aria-hidden="true">ЛШ</span>
+              <span class="teacher-card__rating" role="img" aria-label="Рейтинг 4,8 из 5">★ 4,8</span>
+            </div>
+            <span class="teacher-card__lang">Немецкий</span>
+            <h2 class="teacher-card__name">Лукас Шмидт</h2>
+            <p class="teacher-card__meta">8 лет опыта · A0–B1</p>
+            <p class="teacher-card__text">Носитель языка из Берлина. Помогает с нуля освоить бытовой немецкий и подготовиться к переезду.</p>
+            <div class="teacher-card__footer">
+              <span class="teacher-card__format">Онлайн и офлайн</span>
+              <a class="teacher-card__link" href="signup.html">Записаться →</a>
+            </div>
+          </article>
+
+          <article class="teacher-card" data-lang="english" data-years="5">
+            <div class="teacher-card__top">
+              <span class="teacher-card__avatar" aria-hidden="true">ОП</span>
+              <span class="teacher-card__rating" role="img" aria-label="Рейтинг 4,9 из 5">★ 4,9</span>
+            </div>
+            <span class="teacher-card__lang">Английский</span>
+            <h2 class="teacher-card__name">Ольга Петрова</h2>
+            <p class="teacher-card__meta">5 лет опыта · A1–B1</p>
+            <p class="teacher-card__text">Работает с подростками и взрослыми, которые начинают с нуля. Мягкий темп и много игровой практики.</p>
+            <div class="teacher-card__footer">
+              <span class="teacher-card__format">Онлайн</span>
+              <a class="teacher-card__link" href="signup.html">Записаться →</a>
+            </div>
+          </article>
+
+          <article class="teacher-card" data-lang="business" data-years="6">
+            <div class="teacher-card__top">
+              <span class="teacher-card__avatar" aria-hidden="true">ДС</span>
+              <span class="teacher-card__rating" role="img" aria-label="Рейтинг 4,8 из 5">★ 4,8</span>
+            </div>
+            <span class="teacher-card__lang">Бизнес-английский</span>
+            <h2 class="teacher-card__name">Дмитрий Соколов</h2>
+            <p class="teacher-card__meta">6 лет опыта · B2–C1</p>
+            <p class="teacher-card__text">Английский для IT и финансов. Готовит к собеседованиям и встречам с зарубежными командами.</p>
+            <div class="teacher-card__footer">
+              <span class="teacher-card__format">Онлайн</span>
+              <a class="teacher-card__link" href="signup.html">Записаться →</a>
+            </div>
+          </article>
+
+          <article class="teacher-card" data-lang="spanish" data-years="10">
+            <div class="teacher-card__top">
+              <span class="teacher-card__avatar" aria-hidden="true">КЛ</span>
+              <span class="teacher-card__rating" role="img" aria-label="Рейтинг 5 из 5">★ 5,0</span>
+            </div>
+            <span class="teacher-card__lang">Испанский</span>
+            <h2 class="teacher-card__name">Кармен Лопес</h2>
+            <p class="teacher-card__meta">10 лет опыта · A1–B1</p>
+            <p class="teacher-card__text">Носитель языка из Севильи. Делает упор на аудирование, ритм речи и уверенность в диалоге.</p>
+            <div class="teacher-card__footer">
+              <span class="teacher-card__format">Онлайн и офлайн</span>
+              <a class="teacher-card__link" href="signup.html">Записаться →</a>
+            </div>
+          </article>
+
+          <article class="teacher-card" data-lang="german" data-years="4">
+            <div class="teacher-card__top">
+              <span class="teacher-card__avatar" aria-hidden="true">ФВ</span>
+              <span class="teacher-card__rating" role="img" aria-label="Рейтинг 4,7 из 5">★ 4,7</span>
+            </div>
+            <span class="teacher-card__lang">Немецкий</span>
+            <h2 class="teacher-card__name">Феликс Вагнер</h2>
+            <p class="teacher-card__meta">4 года опыта · A1–A2</p>
+            <p class="teacher-card__text">Объясняет грамматику простыми схемами и сразу выводит её в речь. Подходит для старта с нуля.</p>
+            <div class="teacher-card__footer">
+              <span class="teacher-card__format">Онлайн</span>
+              <a class="teacher-card__link" href="signup.html">Записаться →</a>
+            </div>
+          </article>
+        </div>
+
+        <p class="teachers__empty" id="teachers-empty" hidden>С такими фильтрами преподавателей нет. Сбросьте один из фильтров или оставьте заявку — подберём педагога индивидуально.</p>
+      </div>
+    </section>
+
+    <section class="teachers-cta" aria-labelledby="teachers-cta-title">
+      <div class="container teachers-cta__inner">
+        <div>
+          <span class="eyebrow">Не знаете, кого выбрать?</span>
+          <h2 id="teachers-cta-title">Подберём преподавателя на бесплатном уроке</h2>
+          <p>Познакомимся, определим уровень и предложим двух педагогов под вашу цель. Решение останется за вами.</p>
+        </div>
+        <a href="signup.html" class="btn btn--cta">Записаться на бесплатный урок</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a class="logo" href="index.html">lingua<span class="logo__dot">.</span></a>
+          <p>Языки, которые открывают мир. Для жизни, работы и новых маршрутов.</p>
+        </div>
+
+        <div>
+          <p class="footer__title">Связаться со школой</p>
+          <address class="footer__contacts">
+            <a href="tel:+74951203040">+7 (495) 120-30-40</a>
+            <a href="mailto:hello@lingua.example">hello@lingua.example</a>
+            Москва, ул. Лесная, 12
+          </address>
+        </div>
+
+        <div>
+          <p class="footer__title">Навигация</p>
+          <div class="footer__nav">
+            <a class="btn" href="index.html">Главная</a>
+            <a class="btn" href="courses.html">Курсы</a>
+            <a class="btn" href="schedule.html">Расписание</a>
+            <a class="btn" href="teachers.html">Преподаватели</a>
+            <a class="btn" href="faq.html">FAQ</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span>© 2026 Lingua · учебный проект</span>
+        <span>Все тексты, цены и отзывы — демонстрационные</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/teachers.js"></script>
+</body>
+</html>

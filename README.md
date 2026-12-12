@@ -19,6 +19,8 @@
 | `site/courses.html` | Четыре направления обучения и калькулятор стоимости |
 | `site/signup.html` | Форма записи: маска телефона, клиентская валидация и отправка на сервер |
 | `site/schedule.html` | Расписание: дни недели, время, группы и фильтр по направлению |
+| `site/teachers.html` | Преподаватели: карточки команды и фильтры по языку и опыту |
+| `site/faq.html` | Частые вопросы: аккордеон с ответами о занятиях и оплате |
 
 ## 🎨 Адаптивность и доступность
 * Mobile-first вёрстка и проверка на **320 / 768 / 1280 px**.
@@ -44,6 +46,13 @@
 
 * `schedule-1280.png`, `schedule-768.png`, `schedule-320.png` — адаптивность
 * `schedule-filter-1280.png` — фильтр по направлению «Испанский»
+
+Скриншоты страниц преподавателей и FAQ — в `reports/img/day-11/`:
+
+* `teachers-1280.png`, `teachers-768.png`, `teachers-320.png` — адаптивность
+* `teachers-filter-1280.png` — фильтр «Испанский» и «5+ лет»
+* `faq-1280.png`, `faq-768.png`, `faq-320.png` — адаптивность
+* `faq-open-1280.png` — раскрытый ответ аккордеона
 
 ## 🗄️ База данных
 Заявки сохраняются в MySQL/MariaDB, база `de_prep`, таблица `applications`.
@@ -78,7 +87,7 @@ npx serve site
 de-prep-2027/
 ├── uml/            # Диаграммы (задания 1–2)
 ├── proto/          # Прототипы, экспорты Figma
-├── site/           # Фронтенд: index.html, courses.html, signup.html, schedule.html
+├── site/           # Фронтенд: index.html, courses.html, signup.html, schedule.html, teachers.html, faq.html
 │   ├── css/        # Стили
 │   ├── js/         # Скрипты
 │   └── img/        # Изображения
@@ -92,3 +101,4 @@ de-prep-2027/
 * `reports/day-08.md` — логика калькулятора стоимости и интерактивность.
 * `reports/day-09.md` — PHP и MySQL: сохранение заявки.
 * `reports/day-10.md` — страница расписания занятий и фильтр по направлению.
+* `reports/day-11.md` — преподаватели с фильтрами и FAQ-аккордеон.
